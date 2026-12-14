@@ -1,6 +1,6 @@
 services:
   panel:
-    image: ghcr.io/pelican/panel:latest@sha256:77ba8367635d886e3dafd5f0db070ed20c5ee45de5c1ef98bd5a430d0cc1246e
+    image: ghcr.io/pelican/panel:latest@sha256:cda1dd6fd0382b7711d0c1ded756ee68575353254718804c9b289a0ab391971d
     container_name: pelican
     restart: always
     ports:
